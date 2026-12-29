@@ -1,0 +1,92 @@
+{
+  "schema": "aike-file-link-demo/v1",
+  "generatedAt": "2026-01-01T00:00:00.000Z",
+  "deterministicSeed": "aike-file-link-demo",
+  "rootName": "workspace",
+  "files": [
+    {
+      "relativePath": "project-alpha/DEMO-P001_demo-part-01_V1.0.stl",
+      "sizeBytes": 472,
+      "sha256": "c8ea758407c8ede442cdc71c379ed09e63f692d10b33560be6405b614a3989b2",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-alpha/DEMO-P001_demo-part-01_V1.0.step",
+      "sizeBytes": 355,
+      "sha256": "74291dafeec87435a845d84907303acc2d3f38d0c4bec09a0d13f528587331c9",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-alpha/DEMO-P001_demo-part-01_front.svg",
+      "sizeBytes": 412,
+      "sha256": "110b3db2f5fe81e15a875201c03046185233e0ea36d8dd8239f31e08569a8fcf",
+      "mediaKind": "IMAGE"
+    },
+    {
+      "relativePath": "project-beta/DEMO-P002_demo-part-02_V1.0.stl",
+      "sizeBytes": 472,
+      "sha256": "fed8b25f64393be33d166c95859c39c4757990fbfb4e4e524e24a99777ee2967",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-beta/DEMO-P002_demo-part-02_V1.0.step",
+      "sizeBytes": 355,
+      "sha256": "1168736e0977263f4c7536beda6a28aa449dded81b29ac0dd447be6c4a0a8812",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-beta/DEMO-P002_demo-part-02_front.svg",
+      "sizeBytes": 412,
+      "sha256": "9cb954df7dd296d49bdd56d763ccbdf93bebce3ffd26a59f38130cf698434520",
+      "mediaKind": "IMAGE"
+    },
+    {
+      "relativePath": "project-alpha/DEMO-P003_demo-part-03_V1.0.stl",
+      "sizeBytes": 472,
+      "sha256": "76035aba43a092fb3686a85f9ae35db69b0f9dd1b4acb4a71de5473eee8ac340",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-alpha/DEMO-P003_demo-part-03_archive.prt",
+      "sizeBytes": 74,
+      "sha256": "701b2a198c9330f7ee080d6e40c33487d9c73a2145463660de13e50510df1603",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-alpha/DEMO-P003_demo-part-03_notes.pdf",
+      "sizeBytes": 233,
+      "sha256": "9ac01ef2b0e41544191162a076e81edd57d913fa03106772bddc1cb957d32f8a",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-beta/DEMO-P004_demo-part-04_V1.0.stl",
+      "sizeBytes": 475,
+      "sha256": "9cc00407461686cbeb350ed16c98f7378ef869c25a8e0fa992d46c901c02c237",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-alpha/DEMO-P005_demo-part-05_V1.0.stl",
+      "sizeBytes": 475,
+      "sha256": "198e7566155dc4e9de86e22aa0b7b603319617e53b94c9a39f4a6b4f0b2a2d03",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "project-beta/DEMO-P006_demo-part-06_V1.0.stl",
+      "sizeBytes": 475,
+      "sha256": "788ad01d7a4e374e32daf9f4e58e5a5f57953f33838106c2d4e9d7126a6b8284",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "unlinked/same-name-demo.stl",
+      "sizeBytes": 493,
+      "sha256": "14a1252aea374275c281b107c58069504293c315e1b3b4091986d4bfd8c685da",
+      "mediaKind": "FILE"
+    },
+    {
+      "relativePath": "unlinked/readme.txt",
+      "sizeBytes": 94,
+      "sha256": "104ebb5383c6d923e4cfc65ae2580e1ef55d7b2dd71d4e795ff12521b7e82d30",
+      "mediaKind": "FILE"
+    }
+  ]
+}

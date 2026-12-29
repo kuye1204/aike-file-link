@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>aike-file-link · demo</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>aike-file-link</h1>
+      <p class="muted">Persistent file linking demo · local preview first, explicit save, default-deny API</p>
+    </div>
+    <div class="token-box">
+      <label for="tokenInput">Bearer token</label>
+      <input id="tokenInput" type="password" autocomplete="off" placeholder="Paste a token issued by scripts/issue-token.mjs or npm run demo" />
+      <button id="connectBtn" type="button">Connect</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card">
+      <h2>1. Target entity</h2>
+      <div class="row">
+        <label for="entitySelect">Entity</label>
+        <select id="entitySelect"><option value="">Connect and choose an entity</option></select>
+        <button id="refreshBtn" type="button">Refresh</button>
+      </div>
+      <p id="statusLine" class="status" role="status">Not connected.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Local temporary preview (drop or Ctrl+V)</h2>
+      <div id="dropZone" class="drop-zone" tabindex="0">
+        <strong>Drop files here or press Ctrl+V with an image in the clipboard</strong>
+        <span class="muted">Files stay in browser memory until you click “Save &amp; link”. Nothing is uploaded automatically.</span>
+      </div>
+      <input id="fileInput" type="file" multiple hidden />
+      <div id="tempList" class="temp-list" aria-live="polite"></div>
+      <div class="actions">
+        <button id="saveBtn" type="button" class="primary" disabled>Save &amp; link</button>
+        <button id="cancelBtn" type="button" disabled>Cancel</button>
+        <span id="progress" class="muted"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Linked assets (visible to the current token)</h2>
+      <div id="entityView" class="entity-view muted">No entity selected.</div>
+      <div id="assetList" class="asset-list"></div>
+    </section>
+
+    <section class="card">
+      <h2>4. Audit trail</h2>
+      <pre id="auditView" class="audit">Connect to load audit events.</pre>
+    </section>
+  </main>
+  <script type="module" src="/demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Synthetic demo placeholder for DEMO-P001; 70800; not a validated CAD model'),'2;1');
+FILE_NAME('DEMO-P001; 70800.step','2026-01-01T00:00:00',('aike-file-link synthetic generator'),('demo'),'','','');
+FILE_SCHEMA(('AUTOMOTIVE_DESIGN'));
+ENDSEC;
+DATA;
+/* deterministic demo marker 23011 */
+ENDSEC;
+END-ISO-10303-21;

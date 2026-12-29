@@ -1,0 +1,11 @@
+node_modules/
+runtime/
+.demo-runtime/
+*.log
+.env
+.env.*
+sensitive-rules*.json
+*.private.json
+coverage/
+.DS_Store
+Thumbs.db

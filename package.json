@@ -1,0 +1,43 @@
+{
+  "name": "aike-file-link",
+  "version": "0.1.0",
+  "description": "Generic persistent file-to-entity linking toolkit: stable file identities, idempotent links, SHA-256 dedupe, recoverable withdrawal, default-deny access and audit trails.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check-syntax.mjs",
+    "scan:sensitive": "node scripts/sensitive-scan.mjs",
+    "synthetic": "node scripts/generate-demo.mjs",
+    "demo": "node scripts/demo.mjs",
+    "token": "node scripts/issue-token.mjs"
+  },
+  "files": [
+    "src",
+    "public",
+    "docs",
+    "scripts",
+    "demo",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "keywords": [
+    "file-linking",
+    "file-management",
+    "audit",
+    "default-deny",
+    "dedupe"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
